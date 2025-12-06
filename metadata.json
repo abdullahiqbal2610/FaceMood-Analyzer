@@ -1,0 +1,7 @@
+{
+  "name": "FaceMood CV Analyst",
+  "description": "A real-time Computer Vision dashboard that uses Gemini to analyze facial expressions and score emotions (Happy, Confident, Excited).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
